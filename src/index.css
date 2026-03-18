@@ -4,11 +4,11 @@
 
 @layer base {
   :root {
-    --primary: #BE1E2D; /* Blood Red */
+    --primary: #BE1E2D;
     --primary-hover: #9B1522;
-    --background: #FDF2F2; /* Light Blood/Cream */
+    --background: #FDF2F2;
     --surface: #FFFFFF;
-    --app-bg: #1A1C2C; /* Dark Slate Blue */
+    --app-bg: #1A1C2C;
     --text-primary: #1F2937;
     --text-secondary: #6B7280;
     --card-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.1);
@@ -40,7 +40,6 @@
     @apply p-4 rounded-2xl transition-all duration-300 hover:bg-red-50 text-red-900/40 hover:text-red-900;
   }
 
-  /* Custom Scrollbar for Blood Groups */
   .no-scrollbar::-webkit-scrollbar {
     display: none;
   }
@@ -49,13 +48,11 @@
     scrollbar-width: none;
   }
 
-  /* Micro-animations */
   .hover-lift {
     @apply transition-transform duration-300 hover:-translate-y-1;
   }
 }
 
-/* Page transitions */
 .fade-in {
   animation: fadeIn 0.6s ease-out forwards;
 }

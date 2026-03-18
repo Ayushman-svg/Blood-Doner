@@ -25,7 +25,6 @@ function FilterBar({
         />
       </div>
 
-      {/* Blood Group Selector */}
       <div className="flex flex-col gap-3">
         <div className="flex items-center justify-between">
           <h3 className="text-lg font-bold text-gray-800">Blood Group</h3>
